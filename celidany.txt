@@ -1,0 +1,4 @@
+Prueba de accesos: Verificar si los exempleados siguen teniendo cuentas activas.
+Prueba de respaldos (Backups): Comprobar la periodicidad, el cifrado y las pruebas de restauración de las bases de datos de la empresa.
+Implementacion de un diagrama gatt
+pregunta de backups tipo comprobar la periodicidad,el cifrado y las pruebas de restauracion,Revision de la seguridad de los router
