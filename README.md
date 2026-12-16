@@ -1,2 +1,5 @@
 # mi_curso_python
-codigo de curso
+## codigo de curso
+- texto
+- dr
+**texto**
